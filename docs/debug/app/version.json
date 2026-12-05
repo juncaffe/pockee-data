@@ -58,32 +58,32 @@
   },
   "catalog": {
     "en": {
-      "hash": "5a9e9ff1e405099e3c2364bc95176f16f9c81953d1fac35c6880c643e5fc5092",
-      "rev": "20261201125651"
+      "hash": "aabe272918252d3dabcb44f387e1337ebfc077bbc90b0c0558bb3b8f3ce85ff5",
+      "rev": "20261206003536"
     },
     "id": {
-      "hash": "01854bb7d8a3caca1c8e796bf0fc5a4bac72c7849207bd09bdcff7341508aeaf",
-      "rev": "20261201125651"
+      "hash": "04ddafafb5f5aca589826e9a3717c8a34582d983133c96fc8d06a227cedfb3ba",
+      "rev": "20261206003536"
     },
     "ja": {
-      "hash": "581c7d242c8e1f68fee6195255ab8684da594b9e6a7eaffd496425c7b257797e",
-      "rev": "20261201125651"
+      "hash": "1019ca84f2a1db21cd0f0fc63a9103ece0233d1cc27e85faa44e4ed2dca6601d",
+      "rev": "20261206003536"
     },
     "ko": {
-      "hash": "0d0f81cc199a4486a0d2f9c690aa1b2d37d5093a4be97b75bd5e9091a75e6d53",
-      "rev": "20261201125651"
+      "hash": "d45281acd13e71ea9e4473de5e132d41f9f0d27fa7c69336bdd701ad80421fe2",
+      "rev": "20261206003536"
     },
     "vi": {
-      "hash": "b766b0ddabb3aa561f49e8ed75289fc309dcd1eea4900930a27e086c09324def",
-      "rev": "20261201125651"
+      "hash": "59be0c0fea00ece14744d81415ff6fb585595fc4fbf43be24738a773c3c94ac8",
+      "rev": "20261206003536"
     },
     "zh_cn": {
-      "hash": "30ddb55bb4fbbb0c0aba65a0a0a7f2f3d6c54a26a53074c1c640c7076305e618",
-      "rev": "20261201125651"
+      "hash": "1ce9ad8f16bd3805eaa1fa582960c1b621c71ea96d5333bb04eb0adac3d171e2",
+      "rev": "20261206003536"
     },
     "zh_tw": {
-      "hash": "363c706d9f90cc05bbeccb9790593c3411adac832c9340a2aac22371240e81bb",
-      "rev": "20261201125651"
+      "hash": "b50000ec9d28afe1f25c60084bdadfb3aaf9e3860d3219fcbcf2b56a7326329f",
+      "rev": "20261206003536"
     }
   },
   "receipt": {
