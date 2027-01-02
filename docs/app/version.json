@@ -1,0 +1,196 @@
+{
+  "update": 1,
+  "announcement": 2,
+  "fx": {
+    "currency_names_i18n": 1
+  },
+  "seed": {
+    "ko": {
+      "rev": "20260627093142",
+      "hash": "4dbe0082fe724834a3e765ee2f0566ccaeb19279a10168316cc1b9a60aa18fbe"
+    },
+    "zh-TW": {
+      "rev": "20260613144625",
+      "hash": "663ae5408d7db211d8579bad249344301f4283949bf3680d4214f50b7ebb6c4d"
+    },
+    "ja": {
+      "rev": "20260613144625",
+      "hash": "fb148aae84d1ebb2b243e7699c22495001cd9f727b8eae111a02df931d70d70c"
+    },
+    "en": {
+      "rev": "20260613144625",
+      "hash": "aa4254dba333f33f91e136c6e5dd7b1b7800d966262ef22004454ee7bfe0a883"
+    },
+    "zh-CN": {
+      "rev": "20260613144625",
+      "hash": "e833dd127e983d5f9bc287a6aaffbc7ce79271531cddee178a844947df796eb6"
+    }
+  },
+  "seed_litert_v1": {
+    "ko": {
+      "hash": "02bf64dbd8057f864bcb6fb4bea10d1d8730f87bce0b40a45fbcd93cfe8fae17",
+      "rev": "20261214203945"
+    },
+    "en": {
+      "hash": "a387fd1ae9cc097ce2c164a9df111ee7d6ae5b1d8cb44732962b77fd34b1a54b",
+      "rev": "20261214203945"
+    },
+    "ja": {
+      "hash": "437c69656adb40835e22fc68dda7b36efe79bd1092c52bb648b3284f393a6e45",
+      "rev": "20261214203945"
+    },
+    "zh-CN": {
+      "hash": "b7cf7595c8c1798002345e1b5bbe93ff8ff104e1f5b41bc8e8a0e5708bf27d92",
+      "rev": "20261214203945"
+    },
+    "zh-TW": {
+      "hash": "cbdff01cc4188fb565c788fcf9d341ba95dbd56dffaf398202812880a6d10fd2",
+      "rev": "20261214203945"
+    },
+    "vi": {
+      "hash": "c22a1ed9a3ffcd6ca5228b7b5add280a9e198aeded9822a3b385331f783db9da",
+      "rev": "20261214203945"
+    },
+    "id": {
+      "hash": "47dfe470f01d7fc763327f3bf521126dc87b34ec52097fc17055a2751764b0c5",
+      "rev": "20261214203945"
+    },
+    "pt": {
+      "hash": "b3bb8d79217890c00099ed63528af603b3349632cff0d6d275b3833cb29e25c8",
+      "rev": "20261214203945"
+    }
+  },
+  "catalog": {
+    "en": {
+      "hash": "7ef1a9907fedce0c0e3cc5be979ad826b7ea3d5eac2659ef93322c4f7f7cbdf5",
+      "rev": "20261214210854"
+    },
+    "id": {
+      "hash": "a8114292b076e5e42e1759ee0189207474c8b3530e2461bdf60b51e48e13aa16",
+      "rev": "20261214210854"
+    },
+    "ja": {
+      "hash": "a5330165b6640f78ddbeff189df7a0180946ff2e9fe6a240dd96238b928277a0",
+      "rev": "20261214210854"
+    },
+    "ko": {
+      "hash": "a1def5be390bd9bb07ab6f0eb36b2162eae1d74953bac5a5ed45c43716091fd9",
+      "rev": "20261214210854"
+    },
+    "pt": {
+      "hash": "4fc6e256ccd7919f7d9adeed54b798c46e9b6d56095d04e543f2861ada8bfc64",
+      "rev": "20261214210854"
+    },
+    "vi": {
+      "hash": "059d25a15adb5c8d69ff62070197f0bd843e9188a69edd809f56a4bf33810bee",
+      "rev": "20261214210854"
+    },
+    "zh_cn": {
+      "hash": "9fb24892a9acd5ddea187870dffc371677de8864d128f711117a91dddade1afa",
+      "rev": "20261214210854"
+    },
+    "zh_tw": {
+      "hash": "4383e87dfa52ec38c263ca0b2f733a336a9e97caddc5cabe3f32a1b81b9c7e8c",
+      "rev": "20261214210854"
+    }
+  },
+  "receipt": {
+    "en": {
+      "hash": "29bd18496fbf5ea3e3ebc07966764d982a9f04286d6e071b869c01302a905abb",
+      "rev": "20261005235217"
+    },
+    "id": {
+      "hash": "818f02abc013dc5c19a7a82739d1b4f851f25ebd2756297780dd79fba3bbb149",
+      "rev": "20261027142352"
+    },
+    "ja": {
+      "hash": "beb346ac4f2a101ac0015e0b6c32ccfe1ce52ada684ede6a69938afa2da4413a",
+      "rev": "20261005235217"
+    },
+    "ko": {
+      "hash": "ab5369b391048b5673f003ca72030545a30d069098259351bd25a4162bd9176e",
+      "rev": "20261005235217"
+    },
+    "vi": {
+      "hash": "4653e503be979a640c94be57da521900dabdabc66319ff2109068b2032ddab71",
+      "rev": "20261027142352"
+    },
+    "zh_cn": {
+      "hash": "c380b55803d6cdedec2a410ef5613b9bc931f3393f7b4042356266435079ea0b",
+      "rev": "20261005235217"
+    },
+    "zh_tw": {
+      "hash": "fa9ede6bccb9b394fcb4d9fb5d143ede1e086683f02c729cc8e38f000683fb64",
+      "rev": "20261005235217"
+    }
+  },
+  "updated_at": "2026-06-23T15:45:00+09:00",
+  "cheer": {
+    "en": {
+      "hash": "ee19e4e0f1c266891af9c0a4bd03c9b54df9131b38b30c75caef6b5e8a5ff410",
+      "rev": "20261002161341"
+    },
+    "id": {
+      "hash": "3330525b179801883514125de1fc8bfe91140f48081bd6568e14905ab51ff5ed",
+      "rev": "20261002161341"
+    },
+    "ja": {
+      "hash": "68b64ab7e40a931180c76eb8d4d7d90b29711c6efa695dfe56bcd44f7d113ee2",
+      "rev": "20261002161341"
+    },
+    "ko": {
+      "hash": "730f30d60911cde56f6aaa3300f07f1818b8f521044b74c68cb22fab75153a49",
+      "rev": "20261002161341"
+    },
+    "vi": {
+      "hash": "374382b96b4390bc074fda437629733bb2598c551fec528ba59cb9a1d139044e",
+      "rev": "20261002161341"
+    },
+    "zh_cn": {
+      "hash": "60e532f647677f9ad676223c88b5a25c51a2a5f5000c652f2a05784e37c8ac77",
+      "rev": "20261002161341"
+    },
+    "zh_tw": {
+      "hash": "6b05d961b07c7d7f8279f6ec4d7cee20b11a38a0affcd8300b31c14d01ddacab",
+      "rev": "20261002161341"
+    }
+  },
+  "ios_payment_shortcuts": {
+    "hash": "6fef9f4254d22ad523f17925f4ba17f5020b4120219f692ceba17d75c6ce4a9f",
+    "rev": "20261027171951"
+  },
+  "seed_v2": {
+    "en": {
+      "hash": "6907421d58cfca2f52a81ff77a5c1b58ebaa62886b1ea93e511bc7b4acbdfd03",
+      "rev": "20261217171742"
+    },
+    "id": {
+      "hash": "91ca652e178162ecba145111e62e9a28ce520a40da3ce44a7c85efcb85bcc873",
+      "rev": "20261217171742"
+    },
+    "ja": {
+      "hash": "64fcb57a99b9870cfebb840ee69283e3f788f1aa73f5afb96963b4db548b8df4",
+      "rev": "20261217171742"
+    },
+    "ko": {
+      "hash": "f93514e48a65682318bef869282d02c87977d80a2b28c252ac55bd3c93031af4",
+      "rev": "20261217171742"
+    },
+    "pt": {
+      "hash": "09ab706a22fd8b4c2be1a04779b74fdd1e229253bd8ffd5ab7c07cb36536d1b7",
+      "rev": "20261217171742"
+    },
+    "vi": {
+      "hash": "05a6b51c2714d06c00a67324f5c0309fb3eb717be06a8b34409fafbfdb17786f",
+      "rev": "20261217171742"
+    },
+    "zh-CN": {
+      "hash": "564e42433a098c79858601e49b09839eb556a345da85d92cc491c479ef98f4c3",
+      "rev": "20261217171742"
+    },
+    "zh-TW": {
+      "hash": "b785be84063c31361332f9f5f7efdeb30678d00c492a476efc8e162fa7e76627",
+      "rev": "20261217171742"
+    }
+  }
+}
